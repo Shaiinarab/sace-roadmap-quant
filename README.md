@@ -144,7 +144,7 @@
 Workflow نمی‌تواند Pages را در مخزن جدید به‌صورت خودکار فعال کند؛ فعال‌سازی اولیه باید از تنظیمات مخزن انجام شود.
 
 
-## اتصال به اکوسیستم Zand CE
+## اتصال به اکوسیستم SACE
 
 این مسیر مستقل است، اما از هسته مشترک مهارت‌ها و معیارهای تحویل در [SACE](https://shaiinarab.github.io/zand-ce-association/) و [معماری یادگیری میان‌رشته‌ای](https://github.com/Shaiinarab/zand-ce-association/blob/main/06-research/learning-architecture.md) پیروی می‌کند.
 
@@ -158,6 +158,9 @@ Workflow نمی‌تواند Pages را در مخزن جدید به‌صورت �
 
 تیم‌های پروژه بر اساس مسئله شکل می‌گیرند؛ دانشجوها می‌توانند از چند مسیر عضو بگیرند و با Project Brief، interfaceهای روشن و بازبینی همتا همکاری کنند.
 
+
+
+**مسیرهای تخصصی مکمل SACE:** [مدیریت](https://github.com/Shaiinarab/zand-ce-association/blob/main/06-research/interdisciplinary-management.md) · [حقوق](https://github.com/Shaiinarab/zand-ce-association/blob/main/06-research/interdisciplinary-law.md) · [حسابداری](https://github.com/Shaiinarab/zand-ce-association/blob/main/06-research/interdisciplinary-accounting.md).
 
 ## همکاری میان‌رشته‌ای: مدیریت، حقوق و حسابداری
 
