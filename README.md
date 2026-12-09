@@ -6,9 +6,9 @@
 
 **وب‌سایت:** https://shaiinarab.github.io/Quant-roadmap/
 
-## جایگاه در جامعه مالی زند
+## جایگاه در اکوسیستم مالی SACE
 
-این مسیر شاخه پژوهش کمی در **Zand Financial Systems Lab** است:
+این مسیر شاخه پژوهش کمی در **SACE Financial Systems & Product Lab** است:
 
 - [FinTech Roadmap](https://github.com/Shaiinarab/Fintech-roadmap) — مسئله مشتری، محصول مالی و استارتاپ
 - **Quantitative Finance** — تحلیل داده، مدل‌سازی، پژوهش و مدیریت ریسک
@@ -146,14 +146,49 @@ Workflow نمی‌تواند Pages را در مخزن جدید به‌صورت �
 
 ## اتصال به اکوسیستم Zand CE
 
-این مسیر مستقل است، اما از هسته مشترک مهارت‌ها و معیارهای تحویل در [Zand CE Hub](https://shaiinarab.github.io/zand-ce-association/) و [معماری یادگیری میان‌رشته‌ای](https://github.com/Shaiinarab/zand-ce-association/blob/main/06-research/learning-architecture.md) پیروی می‌کند.
+این مسیر مستقل است، اما از هسته مشترک مهارت‌ها و معیارهای تحویل در [SACE](https://shaiinarab.github.io/zand-ce-association/) و [معماری یادگیری میان‌رشته‌ای](https://github.com/Shaiinarab/zand-ce-association/blob/main/06-research/learning-architecture.md) پیروی می‌کند.
 
 - [Workshop Zero — AI & Agent Engineering](https://shaiinarab.github.io/workshop-zero/)
 - [Bootcraft — Systems & Linux](https://shaiinarab.github.io/bootcraft-workshops/)
-- [Zand Researcher — Research Skills](https://shaiinarab.github.io/zand-researcher/)
+- [Researcher — Research Skills](https://shaiinarab.github.io/zand-researcher/)
 - [CE English — Technical English](https://shaiinarab.github.io/ce-english/)
 - [Web3 & DeFi Roadmap](https://shaiinarab.github.io/web3-roadmap/)
 - [Quantitative Finance Roadmap](https://shaiinarab.github.io/Quant-roadmap/)
 - [FinTech Roadmap](https://shaiinarab.github.io/Fintech-roadmap/)
 
 تیم‌های پروژه بر اساس مسئله شکل می‌گیرند؛ دانشجوها می‌توانند از چند مسیر عضو بگیرند و با Project Brief، interfaceهای روشن و بازبینی همتا همکاری کنند.
+
+
+## همکاری میان‌رشته‌ای: مدیریت، حقوق و حسابداری
+
+مالی کمی فقط الگوریتم یا نمودار نیست؛ مدل باید در تصمیم واقعی، کنترل، گزارش‌گری و چارچوب حقوقی قابل فهم باشد. همکاری با انجمن‌های مدیریت، حقوق و حسابداری در این سند **پیشنهاد** است و قبل از توافق رسمی نباید به‌عنوان مشارکت قطعی معرفی شود.
+
+### مسیرهای تخصصی مکمل
+
+**مدیریت — تصمیم‌سازی و ریسک**
+- تحلیل تصمیم و برنامه‌ریزی سناریو
+- مدیریت ریسک سازمانی، تخصیص منابع و معیارهای عملکرد
+- ارزیابی عدم‌قطعیت مدل برای تصمیم‌گیر غیرمتخصص
+- حکمرانی مدل و مستندسازی مسئولیت تصمیم
+
+**حقوق — داده و رفتار بازار**
+- مجوز، منشأ، شرایط استفاده و محدودیت انتقال داده
+- حریم خصوصی، محرمانگی و حقوق داده
+- تعارض منافع، دست‌کاری بازار و مرزهای رفتار مجاز
+- چارچوب انطباق و حاکمیت مدل؛ مقررات هر فعالیت باید در زمان اجرا از منبع رسمی بررسی شود
+
+**حسابداری — گزارش‌گری و کنترل**
+- تحلیل صورت‌های مالی و جریان نقد
+- کنترل کیفیت داده مالی و تطبیق منبع با گزارش
+- ثبت فرض‌ها، روش محاسبه و audit trail
+- ارزیابی عملکرد و هزینه‌ها با تعریف سازگار شاخص
+
+### پروژه مشترک پیشنهادی
+گزارش تحلیلی یک شرکت فرضی با داده عمومی/ساختگی:
+- کامپیوتر: pipeline داده و نوت‌بوک بازتولیدپذیر
+- Quant: روش تحلیل، فرضیه، عدم‌قطعیت و ریسک
+- مدیریت: تصمیم و سناریوهای جایگزین
+- حقوق: مجوز و محدودیت داده و دامنه استفاده
+- حسابداری: تعریف شاخص و تطبیق با صورت مالی
+
+این پروژه برای آموزش پژوهش و تحلیل است؛ سیگنال معاملاتی، توصیه سرمایه‌گذاری یا مدیریت دارایی واقعی تولید نمی‌کند. هر انجمن می‌تواند شاخه تخصصی خود را مستقل نگه دارد.
