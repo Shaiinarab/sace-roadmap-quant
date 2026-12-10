@@ -12,7 +12,7 @@
 
 - [FinTech Roadmap](https://github.com/Shaiinarab/zand-ce-roadmap-fintech) — مسئله مشتری، محصول مالی و استارتاپ
 - **Quantitative Finance** — تحلیل داده، مدل‌سازی، پژوهش و مدیریت ریسک
-- [Web3 & DeFi Roadmap](https://github.com/Shaiinarab/zand-ce-event-web3) — قرارداد هوشمند، پروتکل و داده آن‌چین
+- [Web3 & DeFi Roadmap](https://github.com/Shaiinarab/zand-ce-roadmap-web3) — قرارداد هوشمند، پروتکل و داده آن‌چین
 
 ## خروجی مورد انتظار
 
@@ -152,7 +152,7 @@ Workflow نمی‌تواند Pages را در مخزن جدید به‌صورت �
 - [Bootcraft — Systems & Linux](https://shaiinarab.github.io/zand-ce-event-bootcraft/)
 - [Researcher — Research Skills](https://shaiinarab.github.io/zand-ce-roadmap-research/)
 - [CE English — Technical English](https://shaiinarab.github.io/zand-ce-course-technical-english/)
-- [Web3 & DeFi Roadmap](https://shaiinarab.github.io/zand-ce-event-web3/)
+- [Web3 & DeFi Roadmap](https://shaiinarab.github.io/zand-ce-roadmap-web3/)
 - [Quantitative Finance Roadmap](https://shaiinarab.github.io/zand-ce-roadmap-quant/)
 - [FinTech Roadmap](https://shaiinarab.github.io/zand-ce-roadmap-fintech/)
 
